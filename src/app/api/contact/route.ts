@@ -13,7 +13,7 @@ export async function POST(request: Request) {
 
     await resend.emails.send({
       from: "PPC STAR Contact Form <onboarding@resend.dev>",
-      to: "ruhelahmed78910@gmail.com",
+      to: "info@ppcstar.co.uk",
       replyTo: email,
       subject: `New Strategy Call Request — ${name} (${company})`,
       html: `
